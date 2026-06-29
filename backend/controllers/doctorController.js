@@ -28,6 +28,7 @@ const loginDoctor = async (req, res) => {
     res.json({ success: false, message: error.message });
   }
 };
+// API to add prescription by doctor
  const addPrescription = async (req, res) => {
   try {
     console.log(req.body);
